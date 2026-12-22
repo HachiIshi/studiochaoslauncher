@@ -1,0 +1,25 @@
+{
+  "studio": "Studio:CHAOS",
+  "games": [
+    {
+      "id": "core-chaos",
+      "listing": "games/core-chaos.md",
+      "builds": {}
+    },
+    {
+      "id": "project-ark",
+      "listing": "games/project-ark.md",
+      "builds": {}
+    },
+    {
+      "id": "project-guinness",
+      "listing": "games/project-guinness.md",
+      "builds": {}
+    },
+    {
+      "id": "project-reloaded",
+      "listing": "games/project-reloaded.md",
+      "builds": {}
+    }
+  ]
+}
