@@ -1,5 +1,5 @@
 ---
-title: Sonic: Core Chaos
+title: Sonic Core Chaos
 tagline: 
 status: In development
 art: art/core-chaos.jpg
