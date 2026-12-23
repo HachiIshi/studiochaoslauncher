@@ -1,0 +1,1 @@
+Upload pictures to this folder and they show up in the launcher.
