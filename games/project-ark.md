@@ -5,5 +5,6 @@ status: In development
 art: art/project-ark.jpg
 cover: art/project-ark.jpg
 focus: 50% 40%
+show name: no
 ---
 
