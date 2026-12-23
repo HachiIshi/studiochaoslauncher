@@ -6,3 +6,7 @@ art: art/project-guinness.jpg
 focus: 50% 40%
 ---
 
+yo this update stuff goes craaaaaaazy lmfao
+
+## v0.0.1 Alpha Build
+- yeah dude this is like the earliest build i lowkey wrote this before i published it lol
