@@ -3,7 +3,7 @@ title: "Project: Guinness"
 tagline: Sonic Heroes but its not a piece of fucking shit
 status: In development
 art: art/project-guinness.jpg
-focus: 70% 20%
+focus: 70% 70%
 ---
 
 yo this update stuff goes craaaaaaazy lmfao
