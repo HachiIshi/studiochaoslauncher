@@ -5,7 +5,7 @@ status: In development
 art: art/core-chaos.jpg
 focus: 50% 35%
 roblox: https://www.roblox.com/games/12797695646/
-cover: art/corechaoscover.png
+cover: art/corechaosPoster1.png
 show name: no
 ---
 
